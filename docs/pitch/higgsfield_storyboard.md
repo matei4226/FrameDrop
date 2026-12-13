@@ -1,6 +1,6 @@
 ﻿# FrameDrop demo: Higgsfield B-roll storyboard
 
-Status (2026-12-13): the Higgsfield CLI is signed in, with the a workspace selected. The free plan has 10 credits. Video jobs return `job_minimum_basic_plan_required`, so they need at least the **Basic** plan. No credits were spent.
+Status (2026-12-13): the Higgsfield CLI is signed in, with a workspace selected. The free plan has 10 credits. Video jobs return `job_minimum_basic_plan_required`, so they need at least the **Basic** plan. No credits were spent.
 `docs/pitch/demo_presentation.mp4` was therefore assembled from local assets only: site screenshots, real rendered clips and festival audio.
 
 ## Ready-to-run commands (after upgrading to Basic)
@@ -33,4 +33,5 @@ Each JSON result contains the mp4 URL. Download the three files to `docs/pitch/b
 | 5 | 30-38 s | "Why this clip" dashboards (festival, film) | Spectrogram, bass drop, chat x11.8, crowd boxes |
 | 6 | 38-43 s | Hub and Upload section (B-roll shot 3 if available) | 1-click download, sent straight to TikTok drafts |
 | 7 | 43-50 s | End card with QR code | framedrop.online |
+
 
