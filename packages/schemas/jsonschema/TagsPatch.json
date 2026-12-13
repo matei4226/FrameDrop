@@ -1,0 +1,63 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Replace (default) or add depending on mode",
+      "title": "Tags"
+    },
+    "mode": {
+      "default": "replace",
+      "enum": [
+        "replace",
+        "add"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "status": {
+      "anyOf": [
+        {
+          "enum": [
+            "queued",
+            "processing",
+            "ready",
+            "published",
+            "archived"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Status"
+    },
+    "hook_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Hook Text"
+    }
+  },
+  "title": "TagsPatch",
+  "type": "object"
+}

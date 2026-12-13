@@ -1,0 +1,48 @@
+{
+  "$defs": {
+    "SignalIn": {
+      "additionalProperties": true,
+      "properties": {
+        "signal_type": {
+          "title": "Signal Type",
+          "type": "string"
+        },
+        "timestamp_sec": {
+          "title": "Timestamp Sec",
+          "type": "number"
+        },
+        "intensity": {
+          "default": 0.0,
+          "title": "Intensity",
+          "type": "number"
+        },
+        "payload": {
+          "additionalProperties": true,
+          "title": "Payload",
+          "type": "object"
+        }
+      },
+      "required": [
+        "signal_type",
+        "timestamp_sec"
+      ],
+      "title": "SignalIn",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "signals": {
+      "items": {
+        "$ref": "#/$defs/SignalIn"
+      },
+      "title": "Signals",
+      "type": "array"
+    }
+  },
+  "required": [
+    "signals"
+  ],
+  "title": "SignalBatch",
+  "type": "object"
+}

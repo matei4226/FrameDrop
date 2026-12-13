@@ -1,0 +1,32 @@
+{
+  "note": "Human-supplied reference from the user's manual scan (2026-12-12). Used for validation, tagging and tuning only. src1 times were given as h:mm and converted to seconds (ASSUMPTION: h:mm, consistent with the 10h15m stream). src2 time is mm:ss.",
+  "src1": {
+    "title": "LIVE: BEACH, PLEASE! FESTIVAL 2026 - DAY 1",
+    "sets": [
+      {"artist": "Vanilla",            "start_sec": 600,   "end_sec": 2640},
+      {"artist": "ApolloRed1",         "start_sec": 3180,  "end_sec": 4680},
+      {"artist": "Prettifun",          "start_sec": 5880,  "end_sec": 9000},
+      {"artist": "Erika Isac",         "start_sec": 9600,  "end_sec": 10800, "note": "after program"},
+      {"artist": "Minelli",            "start_sec": 11220, "end_sec": 12120},
+      {"artist": "Alex Velea",         "start_sec": 12600, "end_sec": 14640},
+      {"artist": "Xaviersobased",      "start_sec": 15780, "end_sec": 18300},
+      {"artist": "Nemzzz",             "start_sec": 19260, "end_sec": 21480},
+      {"artist": "Albert NBN / Beto",  "start_sec": 27060, "end_sec": 30420},
+      {"artist": "IDK (unidentified)", "start_sec": 30540, "end_sec": 34800, "note": "end approximate (~9:40)"}
+    ]
+  },
+  "src2": {
+    "title": "BUZZ HOUSE: THE MOVIE - Official Trailer",
+    "most_viewed_attention": [{"start_sec": 60, "end_sec": 90}]
+  },
+  "src4": {
+    "title": "Buzz House: The Movie (2024) - Vidar Production",
+    "note": "User-supplied key moments (2026-12-13), times are h:mm:ss into the film. Used to choose processing windows and as ground truth.",
+    "key_moments": [
+      {"label": "Plecarea cu barca (leaving by boat)", "t_sec": 1080},
+      {"label": "Sange pe tablou, telefon spart (blood on the painting, broken phone)", "t_sec": 1800},
+      {"label": "Fugit dupa Dracea (chased after Dracea)", "t_sec": 3540},
+      {"label": "Cade monstrul in groapa (the monster falls into the pit)", "start_sec": 4200, "end_sec": 4260}
+    ]
+  }
+}

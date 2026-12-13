@@ -1,0 +1,32 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "queued": {
+      "default": 0,
+      "title": "Queued",
+      "type": "integer"
+    },
+    "paused": {
+      "default": 0,
+      "title": "Paused",
+      "type": "integer"
+    },
+    "uploading": {
+      "default": 0,
+      "title": "Uploading",
+      "type": "integer"
+    },
+    "done": {
+      "default": 0,
+      "title": "Done",
+      "type": "integer"
+    },
+    "failed": {
+      "default": 0,
+      "title": "Failed",
+      "type": "integer"
+    }
+  },
+  "title": "TikTokQueue",
+  "type": "object"
+}

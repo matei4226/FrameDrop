@@ -1,0 +1,44 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "png": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Png"
+    },
+    "mel_bins": {
+      "default": 96,
+      "title": "Mel Bins",
+      "type": "integer"
+    },
+    "t0": {
+      "default": 0.0,
+      "title": "T0",
+      "type": "number"
+    },
+    "t1": {
+      "default": 0.0,
+      "title": "T1",
+      "type": "number"
+    },
+    "fmin": {
+      "default": 20,
+      "title": "Fmin",
+      "type": "number"
+    },
+    "fmax": {
+      "default": 16000,
+      "title": "Fmax",
+      "type": "number"
+    }
+  },
+  "title": "AnalysisSpectrogram",
+  "type": "object"
+}

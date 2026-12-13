@@ -1,0 +1,48 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "comment_id": {
+      "title": "Comment Id",
+      "type": "string"
+    },
+    "text": {
+      "title": "Text",
+      "type": "string"
+    },
+    "author": {
+      "default": "",
+      "title": "Author",
+      "type": "string"
+    },
+    "like_count": {
+      "default": 0,
+      "title": "Like Count",
+      "type": "integer"
+    },
+    "parent": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent"
+    },
+    "ts_refs": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Ts Refs",
+      "type": "array"
+    }
+  },
+  "required": [
+    "comment_id",
+    "text"
+  ],
+  "title": "Comment",
+  "type": "object"
+}

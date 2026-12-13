@@ -1,0 +1,221 @@
+{
+  "$defs": {
+    "TikTokAccount": {
+      "additionalProperties": true,
+      "properties": {
+        "display_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Display Name"
+        }
+      },
+      "title": "TikTokAccount",
+      "type": "object"
+    },
+    "TikTokQueue": {
+      "additionalProperties": true,
+      "properties": {
+        "queued": {
+          "default": 0,
+          "title": "Queued",
+          "type": "integer"
+        },
+        "paused": {
+          "default": 0,
+          "title": "Paused",
+          "type": "integer"
+        },
+        "uploading": {
+          "default": 0,
+          "title": "Uploading",
+          "type": "integer"
+        },
+        "done": {
+          "default": 0,
+          "title": "Done",
+          "type": "integer"
+        },
+        "failed": {
+          "default": 0,
+          "title": "Failed",
+          "type": "integer"
+        }
+      },
+      "title": "TikTokQueue",
+      "type": "object"
+    },
+    "TikTokUploadOut": {
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "integer"
+        },
+        "clip_id": {
+          "title": "Clip Id",
+          "type": "string"
+        },
+        "publish_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publish Id"
+        },
+        "attempts": {
+          "default": 0,
+          "title": "Attempts",
+          "type": "integer"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error"
+        },
+        "created_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Created At"
+        },
+        "updated_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Updated At"
+        }
+      },
+      "required": [
+        "id",
+        "clip_id",
+        "status"
+      ],
+      "title": "TikTokUploadOut",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "configured": {
+      "default": false,
+      "title": "Configured",
+      "type": "boolean"
+    },
+    "connected": {
+      "default": false,
+      "title": "Connected",
+      "type": "boolean"
+    },
+    "account": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TikTokAccount"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "auto_draft": {
+      "default": false,
+      "title": "Auto Draft",
+      "type": "boolean"
+    },
+    "last_uploads": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/TikTokUploadOut"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Last Uploads"
+    },
+    "queue": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TikTokQueue"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "paused": {
+      "default": false,
+      "title": "Paused",
+      "type": "boolean"
+    },
+    "pause_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pause Reason"
+    },
+    "backoff_until": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Backoff Until"
+    }
+  },
+  "title": "TikTokStatus",
+  "type": "object"
+}

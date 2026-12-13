@@ -1,0 +1,126 @@
+{
+  "$defs": {
+    "Variant": {
+      "additionalProperties": true,
+      "properties": {
+        "variant_code": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "title": "Variant Code",
+          "type": "string"
+        },
+        "style": {
+          "enum": [
+            "fast_hook",
+            "story_context"
+          ],
+          "title": "Style",
+          "type": "string"
+        },
+        "hook_text": {
+          "title": "Hook Text",
+          "type": "string"
+        },
+        "trim_start_sec": {
+          "title": "Trim Start Sec",
+          "type": "number"
+        },
+        "trim_end_sec": {
+          "title": "Trim End Sec",
+          "type": "number"
+        },
+        "start_on_peak": {
+          "default": false,
+          "title": "Start On Peak",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "variant_code",
+        "style",
+        "hook_text",
+        "trim_start_sec",
+        "trim_end_sec"
+      ],
+      "title": "Variant",
+      "type": "object"
+    },
+    "VariantTags": {
+      "additionalProperties": true,
+      "properties": {
+        "category": {
+          "enum": [
+            "drop",
+            "crowd_roar",
+            "punchline",
+            "backstage_moment",
+            "plot_twist",
+            "chorus_peak"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "emotion": {
+          "enum": [
+            "hype",
+            "shock",
+            "funny",
+            "intense",
+            "wholesome"
+          ],
+          "title": "Emotion",
+          "type": "string"
+        },
+        "entities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Entities",
+          "type": "array"
+        }
+      },
+      "required": [
+        "category",
+        "emotion"
+      ],
+      "title": "VariantTags",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "moment_id": {
+      "title": "Moment Id",
+      "type": "string"
+    },
+    "model": {
+      "title": "Model",
+      "type": "string"
+    },
+    "fallback": {
+      "default": false,
+      "title": "Fallback",
+      "type": "boolean"
+    },
+    "variants": {
+      "items": {
+        "$ref": "#/$defs/Variant"
+      },
+      "title": "Variants",
+      "type": "array"
+    },
+    "tags": {
+      "$ref": "#/$defs/VariantTags"
+    }
+  },
+  "required": [
+    "moment_id",
+    "model",
+    "variants",
+    "tags"
+  ],
+  "title": "VariantsFile",
+  "type": "object"
+}

@@ -1,0 +1,29 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "text": {
+      "default": "",
+      "title": "Text",
+      "type": "string"
+    },
+    "ts_ref_sec": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ts Ref Sec"
+    },
+    "like_count": {
+      "default": 0,
+      "title": "Like Count",
+      "type": "integer"
+    }
+  },
+  "title": "AnalysisComment",
+  "type": "object"
+}

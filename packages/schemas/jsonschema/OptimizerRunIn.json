@@ -1,0 +1,32 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "simulate": {
+      "default": false,
+      "title": "Simulate",
+      "type": "boolean"
+    },
+    "step": {
+      "default": 0.2,
+      "title": "Step",
+      "type": "number"
+    },
+    "min_weight": {
+      "default": 0.02,
+      "title": "Min Weight",
+      "type": "number"
+    },
+    "max_weight": {
+      "default": 0.6,
+      "title": "Max Weight",
+      "type": "number"
+    },
+    "include_demo": {
+      "default": true,
+      "title": "Include Demo",
+      "type": "boolean"
+    }
+  },
+  "title": "OptimizerRunIn",
+  "type": "object"
+}

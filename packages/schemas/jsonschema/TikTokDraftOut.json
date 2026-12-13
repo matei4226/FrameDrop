@@ -1,0 +1,24 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "clip_id": {
+      "title": "Clip Id",
+      "type": "string"
+    },
+    "upload_id": {
+      "title": "Upload Id",
+      "type": "integer"
+    },
+    "status": {
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "clip_id",
+    "upload_id",
+    "status"
+  ],
+  "title": "TikTokDraftOut",
+  "type": "object"
+}

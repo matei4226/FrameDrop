@@ -1,0 +1,101 @@
+{
+  "$defs": {
+    "RankChange": {
+      "additionalProperties": true,
+      "properties": {
+        "clip_id": {
+          "title": "Clip Id",
+          "type": "string"
+        },
+        "old_rank": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Old Rank"
+        },
+        "new_rank": {
+          "title": "New Rank",
+          "type": "integer"
+        },
+        "old_score": {
+          "title": "Old Score",
+          "type": "number"
+        },
+        "new_score": {
+          "title": "New Score",
+          "type": "number"
+        }
+      },
+      "required": [
+        "clip_id",
+        "new_rank",
+        "old_score",
+        "new_score"
+      ],
+      "title": "RankChange",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "version": {
+      "title": "Version",
+      "type": "integer"
+    },
+    "previous_version": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Previous Version"
+    },
+    "weights": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Weights",
+      "type": "object"
+    },
+    "previous_weights": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Previous Weights",
+      "type": "object"
+    },
+    "clips_scored": {
+      "title": "Clips Scored",
+      "type": "integer"
+    },
+    "samples_used": {
+      "title": "Samples Used",
+      "type": "integer"
+    },
+    "rank_changes": {
+      "items": {
+        "$ref": "#/$defs/RankChange"
+      },
+      "title": "Rank Changes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "weights",
+    "clips_scored",
+    "samples_used"
+  ],
+  "title": "OptimizerRunOut",
+  "type": "object"
+}

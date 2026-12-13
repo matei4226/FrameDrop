@@ -1,0 +1,29 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "title": {
+      "default": "",
+      "title": "Title",
+      "type": "string"
+    },
+    "start_sec": {
+      "default": 0.0,
+      "title": "Start Sec",
+      "type": "number"
+    },
+    "end_sec": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "End Sec"
+    }
+  },
+  "title": "Chapter",
+  "type": "object"
+}

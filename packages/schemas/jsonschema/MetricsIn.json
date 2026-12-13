@@ -1,0 +1,50 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "views": {
+      "default": 0,
+      "title": "Views",
+      "type": "integer"
+    },
+    "avg_watch_pct": {
+      "default": 0.0,
+      "title": "Avg Watch Pct",
+      "type": "number"
+    },
+    "shares": {
+      "default": 0,
+      "title": "Shares",
+      "type": "integer"
+    },
+    "likes": {
+      "default": 0,
+      "title": "Likes",
+      "type": "integer"
+    },
+    "comments": {
+      "default": 0,
+      "title": "Comments",
+      "type": "integer"
+    },
+    "downloads": {
+      "default": 0,
+      "title": "Downloads",
+      "type": "integer"
+    },
+    "recorded_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Recorded At"
+    }
+  },
+  "title": "MetricsIn",
+  "type": "object"
+}

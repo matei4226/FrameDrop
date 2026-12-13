@@ -1,0 +1,48 @@
+# --- secrets (never commit) ---
+.env
+.env.*
+!.env.example
+storage/secrets/
+**/tiktok_tokens.json
+**/admin_token.txt
+*.pem
+
+# --- session logs / personal notes (may contain credentials) ---
+*-create-the-claude-folder.txt
+rules/
+
+# --- media, data and generated artefacts ---
+storage/
+!storage/.gitkeep
+docs/pitch/broll/
+docs/pitch/*.mp4
+*.mp4
+*.wav
+*.webm
+*.mkv
+*.mov
+
+# --- build / runtime ---
+node_modules/
+.next/
+.next-*/
+apps/web/.logs/
+apps/web/test-results/
+apps/web/playwright-report/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.db
+*.log
+
+# --- tooling ---
+.agents/
+.claude/settings.local.json
+skills-lock.json
+.DS_Store
+Thumbs.db
+
+# superseded / build info
+docs/pitch/Hackstage_Pitch_Deck.pptx
+*.tsbuildinfo

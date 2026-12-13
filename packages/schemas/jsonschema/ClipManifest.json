@@ -1,0 +1,95 @@
+{
+  "$defs": {
+    "ClipManifestItem": {
+      "additionalProperties": true,
+      "properties": {
+        "variant_code": {
+          "title": "Variant Code",
+          "type": "string"
+        },
+        "hook_text": {
+          "title": "Hook Text",
+          "type": "string"
+        },
+        "caption_text": {
+          "default": "",
+          "title": "Caption Text",
+          "type": "string"
+        },
+        "mp4": {
+          "title": "Mp4",
+          "type": "string"
+        },
+        "ass": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ass"
+        },
+        "thumb": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Thumb"
+        },
+        "duration_sec": {
+          "title": "Duration Sec",
+          "type": "number"
+        },
+        "width": {
+          "default": 1080,
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "default": 1920,
+          "title": "Height",
+          "type": "integer"
+        },
+        "tags": {
+          "title": "Tags"
+        }
+      },
+      "required": [
+        "variant_code",
+        "hook_text",
+        "mp4",
+        "duration_sec"
+      ],
+      "title": "ClipManifestItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "moment_id": {
+      "title": "Moment Id",
+      "type": "string"
+    },
+    "clips": {
+      "items": {
+        "$ref": "#/$defs/ClipManifestItem"
+      },
+      "title": "Clips",
+      "type": "array"
+    }
+  },
+  "required": [
+    "moment_id",
+    "clips"
+  ],
+  "title": "ClipManifest",
+  "type": "object"
+}

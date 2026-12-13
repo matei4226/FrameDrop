@@ -1,0 +1,32 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "name": {
+      "enum": [
+        "ingest",
+        "detect",
+        "analyze",
+        "render",
+        "register"
+      ],
+      "title": "Name",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "running",
+        "done",
+        "failed"
+      ],
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "status"
+  ],
+  "title": "SourceStage",
+  "type": "object"
+}

@@ -1,0 +1,48 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "signal": {
+      "title": "Signal",
+      "type": "string"
+    },
+    "label": {
+      "default": "",
+      "title": "Label",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Value"
+    },
+    "weight": {
+      "default": 0.0,
+      "title": "Weight",
+      "type": "number"
+    },
+    "t_sec": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "T Sec"
+    }
+  },
+  "required": [
+    "signal"
+  ],
+  "title": "AnalysisReason",
+  "type": "object"
+}

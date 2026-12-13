@@ -1,0 +1,49 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Url"
+    },
+    "source_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Already-ingested source id (skip download)",
+      "title": "Source Id"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Title"
+    },
+    "source_type": {
+      "default": "youtube_vod",
+      "title": "Source Type",
+      "type": "string"
+    }
+  },
+  "title": "SourceCreate",
+  "type": "object"
+}

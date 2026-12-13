@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+syntaxis_schemas/__init__.py
+syntaxis_schemas/models.py
+syntaxis_schemas.egg-info/PKG-INFO
+syntaxis_schemas.egg-info/SOURCES.txt
+syntaxis_schemas.egg-info/dependency_links.txt
+syntaxis_schemas.egg-info/requires.txt
+syntaxis_schemas.egg-info/top_level.txt

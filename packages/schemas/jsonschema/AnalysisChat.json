@@ -1,0 +1,120 @@
+{
+  "$defs": {
+    "AnalysisChatMessage": {
+      "additionalProperties": true,
+      "properties": {
+        "t_sec": {
+          "default": 0.0,
+          "title": "T Sec",
+          "type": "number"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "title": "Author",
+          "type": "string"
+        },
+        "score": {
+          "default": 0.0,
+          "title": "Score",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisChatMessage",
+      "type": "object"
+    },
+    "AnalysisComment": {
+      "additionalProperties": true,
+      "properties": {
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "ts_ref_sec": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ts Ref Sec"
+        },
+        "like_count": {
+          "default": 0,
+          "title": "Like Count",
+          "type": "integer"
+        }
+      },
+      "title": "AnalysisComment",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "available": {
+      "default": false,
+      "title": "Available",
+      "type": "boolean"
+    },
+    "bin_sec": {
+      "default": 1.0,
+      "title": "Bin Sec",
+      "type": "number"
+    },
+    "t": {
+      "items": {
+        "type": "number"
+      },
+      "title": "T",
+      "type": "array"
+    },
+    "rate": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Rate",
+      "type": "array"
+    },
+    "baseline_rate": {
+      "default": 0.0,
+      "title": "Baseline Rate",
+      "type": "number"
+    },
+    "peak_rate": {
+      "default": 0.0,
+      "title": "Peak Rate",
+      "type": "number"
+    },
+    "hype": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Hype",
+      "type": "array"
+    },
+    "top_messages": {
+      "items": {
+        "$ref": "#/$defs/AnalysisChatMessage"
+      },
+      "title": "Top Messages",
+      "type": "array"
+    },
+    "comments": {
+      "items": {
+        "$ref": "#/$defs/AnalysisComment"
+      },
+      "title": "Comments",
+      "type": "array"
+    }
+  },
+  "title": "AnalysisChat",
+  "type": "object"
+}

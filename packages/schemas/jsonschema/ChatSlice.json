@@ -1,0 +1,64 @@
+{
+  "$defs": {
+    "ChatMessage": {
+      "additionalProperties": true,
+      "properties": {
+        "t_sec": {
+          "title": "T Sec",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "title": "Author",
+          "type": "string"
+        },
+        "is_superchat": {
+          "default": false,
+          "title": "Is Superchat",
+          "type": "boolean"
+        },
+        "amount": {
+          "default": 0.0,
+          "title": "Amount",
+          "type": "number"
+        },
+        "badges": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Badges",
+          "type": "array"
+        }
+      },
+      "required": [
+        "t_sec",
+        "text"
+      ],
+      "title": "ChatMessage",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "moment_id": {
+      "title": "Moment Id",
+      "type": "string"
+    },
+    "messages": {
+      "items": {
+        "$ref": "#/$defs/ChatMessage"
+      },
+      "title": "Messages",
+      "type": "array"
+    }
+  },
+  "required": [
+    "moment_id"
+  ],
+  "title": "ChatSlice",
+  "type": "object"
+}

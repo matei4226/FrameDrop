@@ -1,0 +1,148 @@
+{
+  "$defs": {
+    "CrowdBox": {
+      "additionalProperties": true,
+      "properties": {
+        "x": {
+          "default": 0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "default": 0,
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "default": 0,
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "default": 0,
+          "title": "H",
+          "type": "number"
+        },
+        "conf": {
+          "default": 0.0,
+          "title": "Conf",
+          "type": "number"
+        },
+        "label": {
+          "default": "person",
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "title": "CrowdBox",
+      "type": "object"
+    },
+    "CrowdFrame": {
+      "additionalProperties": true,
+      "properties": {
+        "t_sec": {
+          "default": 0.0,
+          "title": "T Sec",
+          "type": "number"
+        },
+        "image": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image"
+        },
+        "width": {
+          "default": 0,
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "default": 0,
+          "title": "Height",
+          "type": "integer"
+        },
+        "boxes": {
+          "items": {
+            "$ref": "#/$defs/CrowdBox"
+          },
+          "title": "Boxes",
+          "type": "array"
+        },
+        "person_count": {
+          "default": 0,
+          "title": "Person Count",
+          "type": "integer"
+        },
+        "motion": {
+          "default": 0.0,
+          "title": "Motion",
+          "type": "number"
+        },
+        "density": {
+          "default": 0.0,
+          "title": "Density",
+          "type": "number"
+        },
+        "hype": {
+          "default": 0.0,
+          "title": "Hype",
+          "type": "number"
+        }
+      },
+      "title": "CrowdFrame",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "available": {
+      "default": false,
+      "title": "Available",
+      "type": "boolean"
+    },
+    "model": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Model"
+    },
+    "sample_every_sec": {
+      "default": 1.0,
+      "title": "Sample Every Sec",
+      "type": "number"
+    },
+    "frames": {
+      "items": {
+        "$ref": "#/$defs/CrowdFrame"
+      },
+      "title": "Frames",
+      "type": "array"
+    },
+    "peak_frame_index": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Peak Frame Index"
+    }
+  },
+  "title": "AnalysisCrowd",
+  "type": "object"
+}

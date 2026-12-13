@@ -1,0 +1,332 @@
+{
+ "src1_m001": {
+  "social": 0.667,
+  "audio_text": 0.301,
+  "peak_sec": 25.5,
+  "breakdown": {
+   "chat_z": 1,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.58,
+   "bass_score": 0.392,
+   "crowd_burst": 0.231,
+   "asr_hit": 0,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m002": {
+  "social": 0.578,
+  "audio_text": 0.193,
+  "peak_sec": 1441.5,
+  "breakdown": {
+   "chat_z": 0.734,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.174,
+   "bass_score": 0.205,
+   "crowd_burst": 0,
+   "asr_hit": 0.391,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m003": {
+  "social": 0.498,
+  "audio_text": 0.236,
+  "peak_sec": 1800.5,
+  "breakdown": {
+   "chat_z": 1,
+   "hype": 0.494,
+   "boost": 0,
+   "audio_rms_z": 0.159,
+   "bass_score": 0.234,
+   "crowd_burst": 0.139,
+   "asr_hit": 0.414,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m004": {
+  "social": 0.217,
+  "audio_text": 0.345,
+  "peak_sec": 8508.5,
+  "breakdown": {
+   "chat_z": 0.294,
+   "hype": 0.356,
+   "boost": 0,
+   "audio_rms_z": 0.378,
+   "bass_score": 0.312,
+   "crowd_burst": 0.29,
+   "asr_hit": 0.4,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m005": {
+  "social": 0.414,
+  "audio_text": 0.176,
+  "peak_sec": 11573.5,
+  "breakdown": {
+   "chat_z": 0.63,
+   "hype": 0.611,
+   "boost": 0,
+   "audio_rms_z": 0.358,
+   "bass_score": 0.345,
+   "crowd_burst": 0,
+   "asr_hit": 0,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m006": {
+  "social": 0.667,
+  "audio_text": 0.277,
+  "peak_sec": 14659.5,
+  "breakdown": {
+   "chat_z": 1,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.328,
+   "bass_score": 0.316,
+   "crowd_burst": 0.195,
+   "asr_hit": 0.271,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m007": {
+  "social": 0.667,
+  "audio_text": 0.229,
+  "peak_sec": 14792.5,
+  "breakdown": {
+   "chat_z": 1,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.176,
+   "bass_score": 0.219,
+   "crowd_burst": 0,
+   "asr_hit": 0.521,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m008": {
+  "social": 0.574,
+  "audio_text": 0.166,
+  "peak_sec": 17062.5,
+  "breakdown": {
+   "chat_z": 0.721,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.127,
+   "bass_score": 0.112,
+   "crowd_burst": 0,
+   "asr_hit": 0.424,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m009": {
+  "social": 0.65,
+  "audio_text": 0.068,
+  "peak_sec": 17834.5,
+  "breakdown": {
+   "chat_z": 0.951,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.118,
+   "bass_score": 0.152,
+   "crowd_burst": 0,
+   "asr_hit": 0,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m010": {
+  "social": 0.604,
+  "audio_text": 0.089,
+  "peak_sec": 18140.5,
+  "breakdown": {
+   "chat_z": 0.812,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.137,
+   "bass_score": 0.218,
+   "crowd_burst": 0,
+   "asr_hit": 0,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m011": {
+  "social": 0.521,
+  "audio_text": 0.307,
+  "peak_sec": 19502.5,
+  "breakdown": {
+   "chat_z": 0.704,
+   "hype": 0.858,
+   "boost": 0,
+   "audio_rms_z": 0.348,
+   "bass_score": 0.286,
+   "crowd_burst": 0.008,
+   "asr_hit": 0.586,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m012": {
+  "social": 0.667,
+  "audio_text": 0.203,
+  "peak_sec": 19868.5,
+  "breakdown": {
+   "chat_z": 1,
+   "hype": 1,
+   "boost": 0,
+   "audio_rms_z": 0.188,
+   "bass_score": 0.208,
+   "crowd_burst": 0,
+   "asr_hit": 0.415,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m013": {
+  "social": 0.364,
+  "audio_text": 0.245,
+  "peak_sec": 20570.5,
+  "breakdown": {
+   "chat_z": 0.398,
+   "hype": 0.694,
+   "boost": 0,
+   "audio_rms_z": 0.291,
+   "bass_score": 0.24,
+   "crowd_burst": 0.024,
+   "asr_hit": 0.425,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m014": {
+  "social": 0.325,
+  "audio_text": 0.272,
+  "peak_sec": 22983.5,
+  "breakdown": {
+   "chat_z": 0.337,
+   "hype": 0.639,
+   "boost": 0,
+   "audio_rms_z": 0.243,
+   "bass_score": 0.254,
+   "crowd_burst": 0.225,
+   "asr_hit": 0.368,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m015": {
+  "social": 0.428,
+  "audio_text": 0.228,
+  "peak_sec": 26225.5,
+  "breakdown": {
+   "chat_z": 0.285,
+   "hype": 1,
+   "boost": 0.289,
+   "audio_rms_z": 0.247,
+   "bass_score": 0.199,
+   "crowd_burst": 0.054,
+   "asr_hit": 0.413,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m016": {
+  "social": 0.478,
+  "audio_text": 0.354,
+  "peak_sec": 26516.5,
+  "breakdown": {
+   "chat_z": 0.472,
+   "hype": 0.963,
+   "boost": 0,
+   "audio_rms_z": 0.259,
+   "bass_score": 0.293,
+   "crowd_burst": 0.363,
+   "asr_hit": 0.502,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m017": {
+  "social": 0.667,
+  "audio_text": 0.212,
+  "peak_sec": 27661.5,
+  "breakdown": {
+   "chat_z": 1,
+   "hype": 1,
+   "boost": 0.289,
+   "audio_rms_z": 0.132,
+   "bass_score": 0.193,
+   "crowd_burst": 0.115,
+   "asr_hit": 0.406,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m018": {
+  "social": 0.519,
+  "audio_text": 0.278,
+  "peak_sec": 33210.5,
+  "breakdown": {
+   "chat_z": 0.625,
+   "hype": 0.931,
+   "boost": 0,
+   "audio_rms_z": 0.208,
+   "bass_score": 0.299,
+   "crowd_burst": 0.201,
+   "asr_hit": 0.406,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m019": {
+  "social": 0.312,
+  "audio_text": 0.358,
+  "peak_sec": 36279.5,
+  "breakdown": {
+   "chat_z": 0.588,
+   "hype": 0.348,
+   "boost": 0,
+   "audio_rms_z": 0.298,
+   "bass_score": 0.436,
+   "crowd_burst": 0.288,
+   "asr_hit": 0.412,
+   "comment_ts_refs": 0
+  }
+ },
+ "src1_m020": {
+  "social": 0.198,
+  "audio_text": 0.286,
+  "peak_sec": 36497.5,
+  "breakdown": {
+   "chat_z": 0.168,
+   "hype": 0.427,
+   "boost": 0,
+   "audio_rms_z": 0.261,
+   "bass_score": 0.374,
+   "crowd_burst": 0.095,
+   "asr_hit": 0.414,
+   "comment_ts_refs": 0
+  }
+ },
+ "src2_m001": {
+  "social": 0.522,
+  "audio_text": 0.337,
+  "peak_sec": 57.5,
+  "breakdown": {
+   "chat_z": 0.294,
+   "hype": 0.272,
+   "boost": 0,
+   "audio_rms_z": 0.206,
+   "bass_score": 0.197,
+   "crowd_burst": 0.402,
+   "asr_hit": 0.541,
+   "comment_ts_refs": 26
+  }
+ },
+ "src2_m002": {
+  "social": 0.483,
+  "audio_text": 0.86,
+  "peak_sec": 153.5,
+  "breakdown": {
+   "chat_z": 0.667,
+   "hype": 0.182,
+   "boost": 0,
+   "audio_rms_z": 1,
+   "bass_score": 1,
+   "crowd_burst": 1,
+   "asr_hit": 0.44,
+   "comment_ts_refs": 6
+  }
+ }
+}

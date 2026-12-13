@@ -1,0 +1,50 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "clip_id": {
+      "title": "Clip Id",
+      "type": "string"
+    },
+    "recorded_at": {
+      "format": "date-time",
+      "title": "Recorded At",
+      "type": "string"
+    },
+    "views": {
+      "title": "Views",
+      "type": "integer"
+    },
+    "avg_watch_pct": {
+      "title": "Avg Watch Pct",
+      "type": "number"
+    },
+    "shares": {
+      "title": "Shares",
+      "type": "integer"
+    },
+    "likes": {
+      "title": "Likes",
+      "type": "integer"
+    },
+    "comments": {
+      "title": "Comments",
+      "type": "integer"
+    },
+    "downloads": {
+      "title": "Downloads",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "clip_id",
+    "recorded_at",
+    "views",
+    "avg_watch_pct",
+    "shares",
+    "likes",
+    "comments",
+    "downloads"
+  ],
+  "title": "MetricsOut",
+  "type": "object"
+}

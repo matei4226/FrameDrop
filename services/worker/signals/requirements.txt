@@ -1,0 +1,7 @@
+yt-dlp>=2026.12.06
+faster-whisper>=1.2.1
+librosa>=0.11
+numpy
+scipy
+soundfile
+pytest

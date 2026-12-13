@@ -1,0 +1,5 @@
+pydantic>=2.5
+httpx>=0.27
+pytest>=8
+# external binaries: ffmpeg + ffprobe (FFMPEG_BIN / FFPROBE_BIN or PATH); Ollama server (OLLAMA_HOST, OLLAMA_MODEL)
+pyspellchecker

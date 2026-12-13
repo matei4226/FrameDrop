@@ -1,0 +1,47 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "chat_z": {
+      "default": 0.0,
+      "title": "Chat Z",
+      "type": "number"
+    },
+    "hype": {
+      "default": 0.0,
+      "title": "Hype",
+      "type": "number"
+    },
+    "boost": {
+      "default": 0.0,
+      "title": "Boost",
+      "type": "number"
+    },
+    "audio_rms_z": {
+      "default": 0.0,
+      "title": "Audio Rms Z",
+      "type": "number"
+    },
+    "bass_score": {
+      "default": 0.0,
+      "title": "Bass Score",
+      "type": "number"
+    },
+    "crowd_burst": {
+      "default": 0.0,
+      "title": "Crowd Burst",
+      "type": "number"
+    },
+    "asr_hit": {
+      "default": 0.0,
+      "title": "Asr Hit",
+      "type": "number"
+    },
+    "comment_ts_refs": {
+      "default": 0,
+      "title": "Comment Ts Refs",
+      "type": "integer"
+    }
+  },
+  "title": "SignalBreakdown",
+  "type": "object"
+}

@@ -1,0 +1,22 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "start": {
+      "default": 0.0,
+      "title": "Start",
+      "type": "number"
+    },
+    "end": {
+      "default": 0.0,
+      "title": "End",
+      "type": "number"
+    },
+    "text": {
+      "default": "",
+      "title": "Text",
+      "type": "string"
+    }
+  },
+  "title": "AnalysisTranscriptSegment",
+  "type": "object"
+}

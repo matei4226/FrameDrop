@@ -1,0 +1,184 @@
+{
+  "$defs": {
+    "AnalysisSpectrogram": {
+      "additionalProperties": true,
+      "properties": {
+        "png": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Png"
+        },
+        "mel_bins": {
+          "default": 96,
+          "title": "Mel Bins",
+          "type": "integer"
+        },
+        "t0": {
+          "default": 0.0,
+          "title": "T0",
+          "type": "number"
+        },
+        "t1": {
+          "default": 0.0,
+          "title": "T1",
+          "type": "number"
+        },
+        "fmin": {
+          "default": 20,
+          "title": "Fmin",
+          "type": "number"
+        },
+        "fmax": {
+          "default": 16000,
+          "title": "Fmax",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisSpectrogram",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "hop_sec": {
+      "default": 0.25,
+      "title": "Hop Sec",
+      "type": "number"
+    },
+    "t": {
+      "items": {
+        "type": "number"
+      },
+      "title": "T",
+      "type": "array"
+    },
+    "rms_db": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Rms Db",
+      "type": "array"
+    },
+    "onset": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Onset",
+      "type": "array"
+    },
+    "spectral_centroid_hz": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Spectral Centroid Hz",
+      "type": "array"
+    },
+    "bands": {
+      "additionalProperties": {
+        "items": {
+          "type": "number"
+        },
+        "type": "array"
+      },
+      "title": "Bands",
+      "type": "object"
+    },
+    "band_edges_hz": {
+      "additionalProperties": {
+        "items": {
+          "type": "number"
+        },
+        "type": "array"
+      },
+      "title": "Band Edges Hz",
+      "type": "object"
+    },
+    "spectrogram": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AnalysisSpectrogram"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "bpm": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Bpm"
+    },
+    "bpm_confidence": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Bpm Confidence"
+    },
+    "beats": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Beats",
+      "type": "array"
+    },
+    "drop_sec": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Drop Sec"
+    },
+    "loudness_peak_db": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Loudness Peak Db"
+    },
+    "key": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Key"
+    }
+  },
+  "title": "AnalysisAudio",
+  "type": "object"
+}

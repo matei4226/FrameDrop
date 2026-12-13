@@ -1,0 +1,37 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "x": {
+      "default": 0,
+      "title": "X",
+      "type": "number"
+    },
+    "y": {
+      "default": 0,
+      "title": "Y",
+      "type": "number"
+    },
+    "w": {
+      "default": 0,
+      "title": "W",
+      "type": "number"
+    },
+    "h": {
+      "default": 0,
+      "title": "H",
+      "type": "number"
+    },
+    "conf": {
+      "default": 0.0,
+      "title": "Conf",
+      "type": "number"
+    },
+    "label": {
+      "default": "person",
+      "title": "Label",
+      "type": "string"
+    }
+  },
+  "title": "CrowdBox",
+  "type": "object"
+}

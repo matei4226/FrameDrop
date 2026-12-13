@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: syntaxis-schemas
+Version: 0.1.0
+Summary: Shared pydantic v2 contracts for SyntAxis (additive-only)
+Requires-Python: >=3.10
+Requires-Dist: pydantic>=2.5

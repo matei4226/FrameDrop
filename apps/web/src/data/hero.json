@@ -1,0 +1,202 @@
+{
+ "n": 36905,
+ "moment": "src1_m017",
+ "peak": 27661.5,
+ "chat_total": 61832,
+ "markers": [
+  {
+   "id": "src1_m001",
+   "peak": 25.5,
+   "hype": 0.887,
+   "clip": false
+  },
+  {
+   "id": "src1_m002",
+   "peak": 1441.5,
+   "hype": 1.0,
+   "clip": true
+  },
+  {
+   "id": "src1_m003",
+   "peak": 1800.5,
+   "hype": 0.906,
+   "clip": false
+  },
+  {
+   "id": "src1_m004",
+   "peak": 8508.5,
+   "hype": 1.0,
+   "clip": true
+  },
+  {
+   "id": "src1_m005",
+   "peak": 11573.5,
+   "hype": 0.871,
+   "clip": true
+  },
+  {
+   "id": "src1_m006",
+   "peak": 14659.5,
+   "hype": 1.0,
+   "clip": true
+  },
+  {
+   "id": "src1_m007",
+   "peak": 14792.5,
+   "hype": 1.0,
+   "clip": false
+  },
+  {
+   "id": "src1_m008",
+   "peak": 17062.5,
+   "hype": 1.0,
+   "clip": true
+  },
+  {
+   "id": "src1_m009",
+   "peak": 17834.5,
+   "hype": 0.889,
+   "clip": false
+  },
+  {
+   "id": "src1_m010",
+   "peak": 18140.5,
+   "hype": 0.904,
+   "clip": false
+  },
+  {
+   "id": "src1_m011",
+   "peak": 19502.5,
+   "hype": 1.0,
+   "clip": false
+  },
+  {
+   "id": "src1_m012",
+   "peak": 19868.5,
+   "hype": 1.0,
+   "clip": true
+  },
+  {
+   "id": "src1_m013",
+   "peak": 20570.5,
+   "hype": 0.975,
+   "clip": false
+  },
+  {
+   "id": "src1_m014",
+   "peak": 22983.5,
+   "hype": 0.876,
+   "clip": false
+  },
+  {
+   "id": "src1_m015",
+   "peak": 26225.5,
+   "hype": 1.0,
+   "clip": false
+  },
+  {
+   "id": "src1_m016",
+   "peak": 26516.5,
+   "hype": 0.999,
+   "clip": false
+  },
+  {
+   "id": "src1_m017",
+   "peak": 27661.5,
+   "hype": 1.0,
+   "clip": true
+  },
+  {
+   "id": "src1_m018",
+   "peak": 33210.5,
+   "hype": 0.948,
+   "clip": false
+  },
+  {
+   "id": "src1_m019",
+   "peak": 36279.5,
+   "hype": 0.921,
+   "clip": false
+  },
+  {
+   "id": "src1_m020",
+   "peak": 36497.5,
+   "hype": 0.942,
+   "clip": false
+  }
+ ],
+ "flags": [
+  {
+   "dt": -14.0,
+   "text": "@Dawit999 tmrw",
+   "author": "@angeloxdd"
+  },
+  {
+   "dt": -12.4,
+   "text": "ww",
+   "author": "@AndrewM10BIH"
+  },
+  {
+   "dt": -12.1,
+   "text": "WHO IS THIS!!!!",
+   "author": "@O05ap"
+  },
+  {
+   "dt": -11.4,
+   "text": "W ",
+   "author": "@Michael555-u7z"
+  },
+  {
+   "dt": -11.4,
+   "text": "carti is not coming",
+   "author": "@dbm_darix"
+  },
+  {
+   "dt": -6.8,
+   "text": "da can?",
+   "author": "@stefan_vxv"
+  },
+  {
+   "dt": -5.5,
+   "text": "cine e cioara?",
+   "author": "@xc3d"
+  },
+  {
+   "dt": 0.6,
+   "text": "da ma daaa",
+   "author": "@Andrei.10.22"
+  },
+  {
+   "dt": 1.1,
+   "text": "W CROWD",
+   "author": "@kengay67"
+  },
+  {
+   "dt": 1.7,
+   "text": "w beto revive",
+   "author": "@real_futbol."
+  },
+  {
+   "dt": 2.0,
+   "text": "Haii betonnn",
+   "author": "@Sky_3ka"
+  },
+  {
+   "dt": 6.1,
+   "text": "mem",
+   "author": "@erqpw13333"
+  },
+  {
+   "dt": 6.3,
+   "text": "carti is in paris ",
+   "author": "@paulburlacu10"
+  },
+  {
+   "dt": 6.8,
+   "text": "cand e playboi carti ba???",
+   "author": "@nusbgd"
+  }
+ ],
+ "peak_chat": 16.666666666666664,
+ "peak_db": -24.201803843180336
+}

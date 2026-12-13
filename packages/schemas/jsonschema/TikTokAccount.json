@@ -1,0 +1,19 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "display_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Display Name"
+    }
+  },
+  "title": "TikTokAccount",
+  "type": "object"
+}

@@ -1,0 +1,41 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "clip_id": {
+      "title": "Clip Id",
+      "type": "string"
+    },
+    "old_rank": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Old Rank"
+    },
+    "new_rank": {
+      "title": "New Rank",
+      "type": "integer"
+    },
+    "old_score": {
+      "title": "Old Score",
+      "type": "number"
+    },
+    "new_score": {
+      "title": "New Score",
+      "type": "number"
+    }
+  },
+  "required": [
+    "clip_id",
+    "new_rank",
+    "old_score",
+    "new_score"
+  ],
+  "title": "RankChange",
+  "type": "object"
+}

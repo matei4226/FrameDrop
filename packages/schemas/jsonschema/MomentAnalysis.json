@@ -1,0 +1,654 @@
+{
+  "$defs": {
+    "AnalysisAudio": {
+      "additionalProperties": true,
+      "properties": {
+        "hop_sec": {
+          "default": 0.25,
+          "title": "Hop Sec",
+          "type": "number"
+        },
+        "t": {
+          "items": {
+            "type": "number"
+          },
+          "title": "T",
+          "type": "array"
+        },
+        "rms_db": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Rms Db",
+          "type": "array"
+        },
+        "onset": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Onset",
+          "type": "array"
+        },
+        "spectral_centroid_hz": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Spectral Centroid Hz",
+          "type": "array"
+        },
+        "bands": {
+          "additionalProperties": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Bands",
+          "type": "object"
+        },
+        "band_edges_hz": {
+          "additionalProperties": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Band Edges Hz",
+          "type": "object"
+        },
+        "spectrogram": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AnalysisSpectrogram"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "bpm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bpm"
+        },
+        "bpm_confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bpm Confidence"
+        },
+        "beats": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Beats",
+          "type": "array"
+        },
+        "drop_sec": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Drop Sec"
+        },
+        "loudness_peak_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Loudness Peak Db"
+        },
+        "key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Key"
+        }
+      },
+      "title": "AnalysisAudio",
+      "type": "object"
+    },
+    "AnalysisChat": {
+      "additionalProperties": true,
+      "properties": {
+        "available": {
+          "default": false,
+          "title": "Available",
+          "type": "boolean"
+        },
+        "bin_sec": {
+          "default": 1.0,
+          "title": "Bin Sec",
+          "type": "number"
+        },
+        "t": {
+          "items": {
+            "type": "number"
+          },
+          "title": "T",
+          "type": "array"
+        },
+        "rate": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Rate",
+          "type": "array"
+        },
+        "baseline_rate": {
+          "default": 0.0,
+          "title": "Baseline Rate",
+          "type": "number"
+        },
+        "peak_rate": {
+          "default": 0.0,
+          "title": "Peak Rate",
+          "type": "number"
+        },
+        "hype": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Hype",
+          "type": "array"
+        },
+        "top_messages": {
+          "items": {
+            "$ref": "#/$defs/AnalysisChatMessage"
+          },
+          "title": "Top Messages",
+          "type": "array"
+        },
+        "comments": {
+          "items": {
+            "$ref": "#/$defs/AnalysisComment"
+          },
+          "title": "Comments",
+          "type": "array"
+        }
+      },
+      "title": "AnalysisChat",
+      "type": "object"
+    },
+    "AnalysisChatMessage": {
+      "additionalProperties": true,
+      "properties": {
+        "t_sec": {
+          "default": 0.0,
+          "title": "T Sec",
+          "type": "number"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "title": "Author",
+          "type": "string"
+        },
+        "score": {
+          "default": 0.0,
+          "title": "Score",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisChatMessage",
+      "type": "object"
+    },
+    "AnalysisComment": {
+      "additionalProperties": true,
+      "properties": {
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "ts_ref_sec": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ts Ref Sec"
+        },
+        "like_count": {
+          "default": 0,
+          "title": "Like Count",
+          "type": "integer"
+        }
+      },
+      "title": "AnalysisComment",
+      "type": "object"
+    },
+    "AnalysisCrowd": {
+      "additionalProperties": true,
+      "properties": {
+        "available": {
+          "default": false,
+          "title": "Available",
+          "type": "boolean"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "sample_every_sec": {
+          "default": 1.0,
+          "title": "Sample Every Sec",
+          "type": "number"
+        },
+        "frames": {
+          "items": {
+            "$ref": "#/$defs/CrowdFrame"
+          },
+          "title": "Frames",
+          "type": "array"
+        },
+        "peak_frame_index": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Peak Frame Index"
+        }
+      },
+      "title": "AnalysisCrowd",
+      "type": "object"
+    },
+    "AnalysisReason": {
+      "additionalProperties": true,
+      "properties": {
+        "signal": {
+          "title": "Signal",
+          "type": "string"
+        },
+        "label": {
+          "default": "",
+          "title": "Label",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "weight": {
+          "default": 0.0,
+          "title": "Weight",
+          "type": "number"
+        },
+        "t_sec": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "T Sec"
+        }
+      },
+      "required": [
+        "signal"
+      ],
+      "title": "AnalysisReason",
+      "type": "object"
+    },
+    "AnalysisScores": {
+      "additionalProperties": true,
+      "properties": {
+        "social": {
+          "default": 0.0,
+          "title": "Social",
+          "type": "number"
+        },
+        "audio": {
+          "default": 0.0,
+          "title": "Audio",
+          "type": "number"
+        },
+        "text": {
+          "default": 0.0,
+          "title": "Text",
+          "type": "number"
+        },
+        "visual": {
+          "default": 0.0,
+          "title": "Visual",
+          "type": "number"
+        },
+        "total": {
+          "default": 0.0,
+          "title": "Total",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisScores",
+      "type": "object"
+    },
+    "AnalysisSpectrogram": {
+      "additionalProperties": true,
+      "properties": {
+        "png": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Png"
+        },
+        "mel_bins": {
+          "default": 96,
+          "title": "Mel Bins",
+          "type": "integer"
+        },
+        "t0": {
+          "default": 0.0,
+          "title": "T0",
+          "type": "number"
+        },
+        "t1": {
+          "default": 0.0,
+          "title": "T1",
+          "type": "number"
+        },
+        "fmin": {
+          "default": 20,
+          "title": "Fmin",
+          "type": "number"
+        },
+        "fmax": {
+          "default": 16000,
+          "title": "Fmax",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisSpectrogram",
+      "type": "object"
+    },
+    "AnalysisTranscriptSegment": {
+      "additionalProperties": true,
+      "properties": {
+        "start": {
+          "default": 0.0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "default": 0.0,
+          "title": "End",
+          "type": "number"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "title": "AnalysisTranscriptSegment",
+      "type": "object"
+    },
+    "AnalysisWindow": {
+      "additionalProperties": true,
+      "properties": {
+        "start_sec": {
+          "default": 0.0,
+          "title": "Start Sec",
+          "type": "number"
+        },
+        "end_sec": {
+          "default": 0.0,
+          "title": "End Sec",
+          "type": "number"
+        },
+        "peak_sec": {
+          "default": 0.0,
+          "title": "Peak Sec",
+          "type": "number"
+        },
+        "context_pad_sec": {
+          "default": 30,
+          "title": "Context Pad Sec",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisWindow",
+      "type": "object"
+    },
+    "CrowdBox": {
+      "additionalProperties": true,
+      "properties": {
+        "x": {
+          "default": 0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "default": 0,
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "default": 0,
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "default": 0,
+          "title": "H",
+          "type": "number"
+        },
+        "conf": {
+          "default": 0.0,
+          "title": "Conf",
+          "type": "number"
+        },
+        "label": {
+          "default": "person",
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "title": "CrowdBox",
+      "type": "object"
+    },
+    "CrowdFrame": {
+      "additionalProperties": true,
+      "properties": {
+        "t_sec": {
+          "default": 0.0,
+          "title": "T Sec",
+          "type": "number"
+        },
+        "image": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image"
+        },
+        "width": {
+          "default": 0,
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "default": 0,
+          "title": "Height",
+          "type": "integer"
+        },
+        "boxes": {
+          "items": {
+            "$ref": "#/$defs/CrowdBox"
+          },
+          "title": "Boxes",
+          "type": "array"
+        },
+        "person_count": {
+          "default": 0,
+          "title": "Person Count",
+          "type": "integer"
+        },
+        "motion": {
+          "default": 0.0,
+          "title": "Motion",
+          "type": "number"
+        },
+        "density": {
+          "default": 0.0,
+          "title": "Density",
+          "type": "number"
+        },
+        "hype": {
+          "default": 0.0,
+          "title": "Hype",
+          "type": "number"
+        }
+      },
+      "title": "CrowdFrame",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "moment_id": {
+      "title": "Moment Id",
+      "type": "string"
+    },
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "window": {
+      "$ref": "#/$defs/AnalysisWindow"
+    },
+    "scores": {
+      "$ref": "#/$defs/AnalysisScores"
+    },
+    "why": {
+      "items": {
+        "$ref": "#/$defs/AnalysisReason"
+      },
+      "title": "Why",
+      "type": "array"
+    },
+    "audio": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AnalysisAudio"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "chat": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AnalysisChat"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "transcript": {
+      "items": {
+        "$ref": "#/$defs/AnalysisTranscriptSegment"
+      },
+      "title": "Transcript",
+      "type": "array"
+    },
+    "crowd": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AnalysisCrowd"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "moment_id",
+    "source_id"
+  ],
+  "title": "MomentAnalysis",
+  "type": "object"
+}

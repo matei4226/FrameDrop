@@ -1,0 +1,103 @@
+{
+  "$defs": {
+    "SignalBreakdown": {
+      "additionalProperties": true,
+      "properties": {
+        "chat_z": {
+          "default": 0.0,
+          "title": "Chat Z",
+          "type": "number"
+        },
+        "hype": {
+          "default": 0.0,
+          "title": "Hype",
+          "type": "number"
+        },
+        "boost": {
+          "default": 0.0,
+          "title": "Boost",
+          "type": "number"
+        },
+        "audio_rms_z": {
+          "default": 0.0,
+          "title": "Audio Rms Z",
+          "type": "number"
+        },
+        "bass_score": {
+          "default": 0.0,
+          "title": "Bass Score",
+          "type": "number"
+        },
+        "crowd_burst": {
+          "default": 0.0,
+          "title": "Crowd Burst",
+          "type": "number"
+        },
+        "asr_hit": {
+          "default": 0.0,
+          "title": "Asr Hit",
+          "type": "number"
+        },
+        "comment_ts_refs": {
+          "default": 0,
+          "title": "Comment Ts Refs",
+          "type": "integer"
+        }
+      },
+      "title": "SignalBreakdown",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "moment_id": {
+      "title": "Moment Id",
+      "type": "string"
+    },
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "start_sec": {
+      "title": "Start Sec",
+      "type": "number"
+    },
+    "end_sec": {
+      "title": "End Sec",
+      "type": "number"
+    },
+    "peak_sec": {
+      "title": "Peak Sec",
+      "type": "number"
+    },
+    "hype_score": {
+      "title": "Hype Score",
+      "type": "number"
+    },
+    "signal_breakdown": {
+      "$ref": "#/$defs/SignalBreakdown"
+    },
+    "context_summary": {
+      "default": "",
+      "title": "Context Summary",
+      "type": "string"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tags",
+      "type": "array"
+    }
+  },
+  "required": [
+    "moment_id",
+    "source_id",
+    "start_sec",
+    "end_sec",
+    "peak_sec",
+    "hype_score"
+  ],
+  "title": "Moment",
+  "type": "object"
+}

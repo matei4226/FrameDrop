@@ -1,0 +1,32 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "social": {
+      "default": 0.0,
+      "title": "Social",
+      "type": "number"
+    },
+    "audio": {
+      "default": 0.0,
+      "title": "Audio",
+      "type": "number"
+    },
+    "text": {
+      "default": 0.0,
+      "title": "Text",
+      "type": "number"
+    },
+    "visual": {
+      "default": 0.0,
+      "title": "Visual",
+      "type": "number"
+    },
+    "total": {
+      "default": 0.0,
+      "title": "Total",
+      "type": "number"
+    }
+  },
+  "title": "AnalysisScores",
+  "type": "object"
+}

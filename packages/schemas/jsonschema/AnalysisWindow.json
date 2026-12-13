@@ -1,0 +1,27 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "start_sec": {
+      "default": 0.0,
+      "title": "Start Sec",
+      "type": "number"
+    },
+    "end_sec": {
+      "default": 0.0,
+      "title": "End Sec",
+      "type": "number"
+    },
+    "peak_sec": {
+      "default": 0.0,
+      "title": "Peak Sec",
+      "type": "number"
+    },
+    "context_pad_sec": {
+      "default": 30,
+      "title": "Context Pad Sec",
+      "type": "number"
+    }
+  },
+  "title": "AnalysisWindow",
+  "type": "object"
+}

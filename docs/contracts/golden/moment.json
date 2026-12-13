@@ -1,0 +1,11 @@
+{
+  "moment_id": "golden_m001",
+  "source_id": "golden",
+  "start_sec": 20.0,
+  "end_sec": 52.0,
+  "peak_sec": 34.5,
+  "hype_score": 0.87,
+  "signal_breakdown": {"chat_z": 0.9, "hype": 0.8, "boost": 0.2, "audio_rms_z": 0.7, "bass_score": 0.6, "crowd_burst": 0.5, "asr_hit": 1.0, "comment_ts_refs": 2},
+  "context_summary": "Chat spike and loud crowd burst around 00:34; messages about the drop; speaker shouts the punchline.",
+  "tags": []
+}

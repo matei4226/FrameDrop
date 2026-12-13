@@ -1,0 +1,41 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "category": {
+      "enum": [
+        "drop",
+        "crowd_roar",
+        "punchline",
+        "backstage_moment",
+        "plot_twist",
+        "chorus_peak"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "emotion": {
+      "enum": [
+        "hype",
+        "shock",
+        "funny",
+        "intense",
+        "wholesome"
+      ],
+      "title": "Emotion",
+      "type": "string"
+    },
+    "entities": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Entities",
+      "type": "array"
+    }
+  },
+  "required": [
+    "category",
+    "emotion"
+  ],
+  "title": "VariantTags",
+  "type": "object"
+}

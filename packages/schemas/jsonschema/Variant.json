@@ -1,0 +1,47 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "variant_code": {
+      "enum": [
+        "A",
+        "B"
+      ],
+      "title": "Variant Code",
+      "type": "string"
+    },
+    "style": {
+      "enum": [
+        "fast_hook",
+        "story_context"
+      ],
+      "title": "Style",
+      "type": "string"
+    },
+    "hook_text": {
+      "title": "Hook Text",
+      "type": "string"
+    },
+    "trim_start_sec": {
+      "title": "Trim Start Sec",
+      "type": "number"
+    },
+    "trim_end_sec": {
+      "title": "Trim End Sec",
+      "type": "number"
+    },
+    "start_on_peak": {
+      "default": false,
+      "title": "Start On Peak",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "variant_code",
+    "style",
+    "hook_text",
+    "trim_start_sec",
+    "trim_end_sec"
+  ],
+  "title": "Variant",
+  "type": "object"
+}

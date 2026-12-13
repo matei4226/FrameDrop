@@ -1,0 +1,28 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "url": {
+      "description": "https YouTube video link (youtube.com, m.youtube.com, youtu.be)",
+      "title": "Url",
+      "type": "string"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Optional free text, max 500 chars",
+      "title": "Note"
+    }
+  },
+  "required": [
+    "url"
+  ],
+  "title": "SubmissionCreate",
+  "type": "object"
+}

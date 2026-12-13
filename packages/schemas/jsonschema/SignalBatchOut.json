@@ -1,0 +1,19 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "inserted": {
+      "title": "Inserted",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "source_id",
+    "inserted"
+  ],
+  "title": "SignalBatchOut",
+  "type": "object"
+}

@@ -1,0 +1,27 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "t_sec": {
+      "default": 0.0,
+      "title": "T Sec",
+      "type": "number"
+    },
+    "text": {
+      "default": "",
+      "title": "Text",
+      "type": "string"
+    },
+    "author": {
+      "default": "",
+      "title": "Author",
+      "type": "string"
+    },
+    "score": {
+      "default": 0.0,
+      "title": "Score",
+      "type": "number"
+    }
+  },
+  "title": "AnalysisChatMessage",
+  "type": "object"
+}

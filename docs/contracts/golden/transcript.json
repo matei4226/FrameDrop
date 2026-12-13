@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "segments": [
+    {"start": 24.0, "end": 28.4, "text": "Okay everybody, are you ready for this one?",
+     "words": [{"word":"Okay","start":24.0,"end":24.4,"prob":0.98},{"word":"everybody,","start":24.4,"end":25.1,"prob":0.97},{"word":"are","start":25.3,"end":25.5,"prob":0.99},{"word":"you","start":25.5,"end":25.7,"prob":0.99},{"word":"ready","start":25.7,"end":26.2,"prob":0.98},{"word":"for","start":26.2,"end":26.4,"prob":0.99},{"word":"this","start":26.4,"end":26.7,"prob":0.99},{"word":"one?","start":26.7,"end":28.4,"prob":0.96}]},
+    {"start": 33.0, "end": 36.2, "text": "Three, two, one, DROP IT!",
+     "words": [{"word":"Three,","start":33.0,"end":33.6,"prob":0.97},{"word":"two,","start":33.7,"end":34.1,"prob":0.98},{"word":"one,","start":34.2,"end":34.5,"prob":0.98},{"word":"DROP","start":34.5,"end":35.2,"prob":0.95},{"word":"IT!","start":35.2,"end":36.2,"prob":0.94}]},
+    {"start": 41.0, "end": 44.0, "text": "That was insane, look at the crowd!",
+     "words": [{"word":"That","start":41.0,"end":41.3,"prob":0.99},{"word":"was","start":41.3,"end":41.5,"prob":0.99},{"word":"insane,","start":41.5,"end":42.2,"prob":0.97},{"word":"look","start":42.4,"end":42.7,"prob":0.99},{"word":"at","start":42.7,"end":42.8,"prob":0.99},{"word":"the","start":42.8,"end":42.9,"prob":0.99},{"word":"crowd!","start":42.9,"end":44.0,"prob":0.96}]}
+  ]
+}
