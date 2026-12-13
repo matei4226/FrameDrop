@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/matei4226/FrameDrop/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/matei4226/FrameDrop/actions/workflows/tests.yml/badge.svg"/></a>
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-C8FF2E?style=flat-square&labelColor=000"/>
+  <a href="https://framedrop.online"><img alt="live" src="https://img.shields.io/badge/live-framedrop.online-8FD3FF?style=flat-square&labelColor=000"/></a>
+</p>
+
+<p align="center">
   <img src="docs/assets/banner.png" alt="FrameDrop cover" width="100%"/>
 </p>
 
@@ -179,7 +185,27 @@ Big Shoulders (display), Geist (body) and Martian Mono (data) on the site; Bahns
 | QA | Playwright, pytest, jsonschema, custom contract, smoke and ownership-guard tools |
 | Pitch | PptxGenJS, react-icons, sharp, qrcode, FFmpeg/ASS motion titles |
 
-## 09 · Roadmap
+## 09 · How we used AI
+
+FrameDrop was built in 48 hours by **one human product owner leading a team of Claude Code agents**, organised like a real engineering team:
+
+| Agent | Role | Owns |
+|---|---|---|
+| **cto-lead** | CTO / systems architect, and the only agent the human talks to. Breaks goals into non-overlapping tasks, writes the contracts, delegates, reconciles, reports | `docs/contracts/` |
+| **signal-ingest-agent** | Ingest, signals, ASR, crowd vision, detection and NMS, analysis | `services/worker/signals/` |
+| **ugc-editor-agent** | Grounded LLM hooks, subtitles, 9:16 render, previews | `services/worker/editor/` |
+| **api-scoring-agent** | API, schemas, storage, optimizer, TikTok, uploads | `services/api/`, `packages/schemas/` |
+| **frontend-spatial-agent** | Next.js spatial UI, Playwright e2e, Cloudflare deploy | `apps/web/` |
+| **qa-smoke-agent** | Independent validators, smoke, regression and edge cases, ownership guard | `tests/` |
+
+How it worked:
+- **Contracts first.** The CTO agent froze JSON contracts and golden samples before any code, so the agents built in parallel against the same shapes ([`PIPELINE.md`](docs/contracts/PIPELINE.md), [`ANALYSIS.md`](docs/contracts/ANALYSIS.md)).
+- **Strict ownership, no overwrites.** Every agent writes only to its own paths, and cross-boundary changes go through the CTO agent. Shared schemas change only by additive versions. The QA agent's ownership guard hashes the guarded files to catch unexpected changes.
+- **Evidence over claims.** Every handoff came with commands, sample payloads and test results. The QA agent validated independently, without importing the code it checked.
+- **AI inside the product.** A local Qwen model (Ollama) writes hooks that a filter forces to be grounded in the transcript, chat or metadata, so they cannot invent facts. Whisper and YOLO feed the signals.
+- **Other tools.** ChatGPT and Gemini for ideation, Higgsfield for the B-roll storyboard, Newly.app for frontend prototyping. The agent definitions live in [`.claude/agents/`](.claude/agents).
+
+## 10 · Roadmap
 
 - **Shipped:** multimodal peaks · A/B 9:16 · Why panel · YOLO crowd vision · TikTok drafts · public upload
 - **Next:** real-time clipping while the stream is live · direct publish to TikTok, Reels and Shorts
